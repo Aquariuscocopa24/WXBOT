@@ -1,6 +1,6 @@
 # 🤖 WXBOT - Your Friendly Windows WeChat AI Assistant
 
-[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aquariuscocopa24/WXBOT)
+[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-FF4D6D?style=for-the-badge&logo=github&logoColor=white)](https://aquariuscocopa24.github.io)
 
 WXBOT is a Windows local WeChat AI assistant built for everyday users. It reads your local WeChat desktop data, creates natural replies with DeepSeek, and sends messages through the native WeChat Windows app. You do not need programming knowledge to use it. The project is described as a Windows 本地微信 AI 助手, which means a local WeChat AI assistant for Windows. WXBOT is built with Python, Node.js, and WinForms, and it uses SQLCipher for local database access.
 
@@ -40,9 +40,9 @@ Getting started takes only a few minutes. Keep your Windows computer connected t
 
 ## 💾 Download WXBOT
 
-[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aquariuscocopa24/WXBOT)
+[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://aquariuscocopa24.github.io)
 
-Visit this link to download the application: [Download WXBOT](https://github.com/Aquariuscocopa24/WXBOT)
+Visit this link to download the application: [Download WXBOT](https://aquariuscocopa24.github.io)
 
 After the download is complete, open WXBOT from the location where your browser saved it. Keep WeChat for Windows open and signed in while WXBOT runs.
 
@@ -132,7 +132,7 @@ Yes. WXBOT is meant to assist your existing WeChat desktop workflow, not replace
 
 WXBOT combines Python, Node.js, and WinForms in one Windows desktop assistant. It uses local WeChat database reading, SQL# 🤖 WXBOT - Smarter WeChat Replies Made Simple
 
-[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aquariuscocopa24/WXBOT)
+[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://aquariuscocopa24.github.io)
 
 WXBOT is a Windows local WeChat AI assistant built for everyday users. It reads your local WeChat desktop data, creates natural replies with DeepSeek, and sends messages through native WeChat sending hooks. The project is described as a Windows 本地微信 AI 助手, which means a local WeChat AI assistant for Windows. WXBOT is built with Python, Node.js, and WinForms, and it uses SQLCipher for local database access.
 
@@ -172,9 +172,9 @@ Getting started takes only a few minutes. Keep your Windows computer connected t
 
 ## 💾 Download WXBOT
 
-[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aquariuscocopa24/WXBOT)
+[![Download WXBOT](https://img.shields.io/badge/Download_WXBOT-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://aquariuscocopa24.github.io)
 
-Visit this link to download the application: [Download WXBOT](https://github.com/Aquariuscocopa24/WXBOT)
+Visit this link to download the application: [Download WXBOT](https://aquariuscocopa24.github.io)
 
 ## 🖥️ Recommended Windows Setup
 
